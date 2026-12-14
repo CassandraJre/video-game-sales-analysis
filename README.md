@@ -1,6 +1,6 @@
 # Video Game Sales Analysis (R + WEKA)
  
-A data mining course project at Worcester State University (CS 453, Data Mining), done with Eyerusalem Orlandini. We cleaned and analyzed a dataset of **64,016 video game releases from 1971 to 2024**. We used R for visualization and statistics, and WEKA to test machine learning models.
+A data mining project done by Cassandra Jreij and Eyerusalem Orlandini. We cleaned and analyzed a dataset of **64,016 video game releases from 1971 to 2024**. We used R for visualization and statistics, and WEKA to test machine learning models.
  
  
 ## Dataset
